@@ -1,0 +1,35 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+div{
+    background-image: url(https://ik.imagekit.io/azpvyr1z8/Projects/todolistbg.png_updatedAt=1700761069523?updatedAt=1759680772462);
+    height: 600px;
+    width: 300px;
+    color: white;
+}
+h1{
+    text-align: center;
+    font-weight: 900;
+    }
+.p1{
+    font-family: 'roboto';
+    text-align: center;
+}
+.p2{
+    font-size: small;
+}
+button{
+    background-color: orange;
+    text-align: center;
+    padding: 10px 20px;
+    display: block;
+    margin: auto;
+    color: white;
+
+}
+.p3{
+    text-align: center;
+    font-size: x-small;
+    text-decoration: underline;
+}
